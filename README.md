@@ -45,6 +45,20 @@ This project performs Exploratory Data Analysis (EDA) on the Amazon Reviews data
 Amazon_Reviews_EDA/
 │── eda.py
 │── README.md
-``` 
+```
+## Dataset
 
-> *Note:* Download the train.csv dataset separately and place it in the project folder before running the code.
+The dataset used for this project is **Amazon Reviews (`train.csv`)**. Due to its large file size, it is not included in this repository.
+
+You can obtain the dataset from a publicly available Amazon Reviews dataset source, place the `train.csv` file in the project directory, and then run the Python scripts.
+
+**Expected Dataset File:**
+- `train.csv`
+
+**Columns Used:**
+- `label` – Review sentiment
+- `title` – Review title
+- `text` – Review content
+  
+## Conclusion
+The exploratory data analysis provides a clear understanding of the dataset, identifies important patterns, and prepares the data for visualization and machine learning.
